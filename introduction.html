@@ -223,6 +223,105 @@
         }
 
 
+
+
+
+           .biocontainer{
+            margin: auto;
+        
+        }
+
+        .biointro {
+            font-size: 16px;
+            line-height: 1.6;
+            margin-bottom: 35px;
+
+        }
+
+        .biocomputer-types{
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+
+        }
+
+        .biotype-card{
+            border-radius: 12px;
+            overflow: hidden;
+            min-height: 365px;
+        }
+
+        .biocard-heading{
+            padding: 17px 15px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            color: white;
+            font-size: 18px;
+            font-weight: bold;
+        }
+
+        .bionumber{
+            background: rgba(255,255,255,0.85);
+            color: #526174;
+            width: 28px;
+            height: 28px;
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+        }
+
+        .blue{
+            background:  #d5e8f7;
+        }
+
+        .blue .biocard-heading{
+            background: #2877bb;
+        }
+
+        .green {
+            background: #d5eee1;
+        }
+
+        .green .biocard-heading {
+            background: #269a6d;
+        }
+
+        .purple{
+            background: #e5dced;
+        }
+
+        .purple .biocard-heading {
+            background: #9061a0;
+        }
+
+        .biocard-content {
+            padding: 15px;
+        }
+
+        .biocomputer-item {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 20px;
+            font-size: 16px;
+            line-height: 1.5;
+        }
+
+        .biocomputer-icon {
+            width: 65px;
+            min-width: 65px;
+            height: 58px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 38px;
+        }
+
+
+
         .feedback {
             margin-top: 30px;
             padding: 20px;
@@ -968,34 +1067,108 @@ color: #005f99;
                 <br>A computer helps people perform tasks quickly, accurately, and efficiently.
             </p>
 <br>
-            <h3 style="text-align: center;">Types of Computer</h3>
-            <p>Computers are classified into different types based on their size and power, function, and purpose. Each types is
-            designed to handle specific tasks, from simple personal use to complex scientific operations. Below are the main types
-            of computers:</p>
-<br>
-            <ol>
-                <li>Based on size and power</li>
-                <ul>
-                    <li>Supercomputer</li>
-                    <li>Mainframe Computer</li>
-                    <li>Minicomputer</li>
-                    <li>Microcomputer / Personal Computer</li>
-                </ul>
-                <br>
-                <li>Based on Purpose</li>
-                <ul>
-                    <li>General Purpose Computer</li>
-                    <li>Special Purpose Computer</li>
-                </ul>
-                <br>
-                <li>Based on Function</li>
-                <ul>
-                    <li>Analog Computer</li>
-                    <li>Digital Computer</li>
-                    <li>Hybrid Computer</li>
-                </ul>
-            </ol>
-<br>
+
+
+            <div class="biocontainer">
+
+    <h1  class="bio">Types of Computer</h1 >
+
+    <p class="biointro">
+         Computers are classified into different types based on their size and
+        power, function, and purpose. Each type is designed to handle specific
+        tasks, from simple personal use to complex scientific operations.
+        Below are the main types of computers:
+    </p>
+
+    <div class="biocomputer-types">
+
+        <div class="biotype-card blue">
+
+            <div class="biocard-heading">
+                <span>1. Based on Size &amp; Power</span>
+                <span class="bionumber">1</span>
+            </div>
+
+            <div class="biocard-conent">
+
+                <div class="biocomputer-item">
+                    <div class="biocomputer-icon">🏢</div>
+                    <span style="color: #000;">Supercomputer</span>
+                </div>
+
+                <div class="biocomputer-item">
+                    <div class="biocomputer-icon">🖥️</div>
+                    <span style="color: #000;">Mainframe Computer</span>
+                </div>
+
+                <div class="biocomputer-item">
+                    <div class="biocomputer-icon">🗄️</div>
+                    <span style="color: #000;">Minicomputer</span>
+                </div>
+
+                <div class="biocomputer-item">
+                    <div class="biocomputer-icon">💻</div>
+                    <span style="color: #000;">Microcomputer / Personal Computer</span>
+                </div>
+
+
+            </div>
+        </div>
+
+        <div class="biotype-card green">
+
+            <div class="biocard-heading">
+                <span>2. Based on Purpose</span>
+                <span class="bionumber">2</span>
+            </div>
+
+            <div class="biocard-conent">
+
+                <div class="biocomputer-item">
+                    <div class="biocomputer-icon">🖥️</div>
+                    <span style="color: #000;">General Purpose Computer</span>
+                </div>
+
+                <div class="biocomputer-item">
+                    <div class="biocomputer-icon">⚙️</div>
+                    <span style="color: #000;">Specific Purpose Computer</span>
+                </div>
+
+            </div>
+        </div>
+
+        <div class="biotype-card purple">
+
+            <div class="biocard-heading">
+                <span>3. Based on Function</span>
+                <span class="bionumber">3</span>
+            </div>
+
+            <div class="biocard-conent">
+
+                <div class="biocomputer-item">
+                    <div class="biocomputer-icon">🎛️</div>
+                    <span style="color: #000;">Analog Computer</span>
+                </div>
+
+                <div class="biocomputer-item">
+                    <div class="biocomputer-icon">🌐</div>
+                    <span style="color: #000;">Digital Computer</span>
+                </div>
+
+                <div class="biocomputer-item">
+                    <div class="biocomputer-icon">🔌</div>
+                    <span style="color: #000;">Hybrid Computer</span>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+</div>
+
+
+           
 <div>
             <h2 style="text-align: center;">Based on Size and Power</h2>
             <p><strong style="color: #0a66c2;">Supercomputer:</strong> A supercomputer is the largest and most powerful type of computer. It performs very complex calculations at extremely high speed.</p>
